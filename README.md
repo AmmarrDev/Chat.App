@@ -11,7 +11,7 @@ A real-time chat application built with ASP.NET Core 8, WebSocket, and Google Di
 - **Frontend:** HTML, CSS, Vanilla JavaScript
 - **Backend:** ASP.NET Core 8
 - **Real-time:** WebSocket (built-in ASP.NET Core middleware)
-- **NLP:** Google Dialogflow ES
+- **NLP:** Nuget Package Google Dialogflow ES
 
 ---
 
@@ -27,7 +27,6 @@ A real-time chat application built with ASP.NET Core 8, WebSocket, and Google Di
 **1. Clone the repo**
 ```bash
 git clone https://github.com/AmmarrDev/Chat.App
-cd ChatApp/ChatApp.Server
 ```
 
 **2. Add credentials** — Place your service account file in project root:
@@ -76,4 +75,4 @@ Open browser → `https://localhost:7069`
 ---
 
 ## Project Structure
-> ⚠️ `service-account.json` is gitignored — never commit credentials.
+> ⚠️ `service-account.json` is gitignored - you can get it by extracting the zip package.
